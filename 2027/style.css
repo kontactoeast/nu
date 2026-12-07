@@ -61,3 +61,12 @@ dt{font-size:.875rem;color:var(--muted);font-weight:700}dd{margin:0}.area-band{b
   #festival .split p:not(.label):not(.theme),.concept-intro,.concept-programmes,.tagline{font-size:.6875rem}
   .hero-copy h1{font-size:clamp(3.1rem,12vw,4.5rem)}
 }
+
+.kv-hero{padding-block:clamp(.85rem,2.4vw,2.1rem) 1.2rem}
+.kv-title{position:absolute;width:1px;height:1px;clip-path:inset(50%);overflow:hidden;white-space:nowrap}
+.kv-hero .festival-kv{aspect-ratio:16 / 9;object-fit:contain}
+.kv-bar,.kv-actions{display:flex;align-items:center;flex-wrap:wrap;gap:.75rem 1.25rem}
+.kv-bar{justify-content:space-between;padding-top:1rem}
+.kv-bar .tagline{max-width:none;margin:0}
+.kv-language{font-weight:700}
+.kv-hero .kv-language:focus-visible{outline-color:var(--lime)}
