@@ -71,7 +71,13 @@ dt{font-size:.875rem;color:var(--muted);font-weight:700}dd{margin:0}.area-band{b
 .kv-language{font-weight:700}
 .kv-hero .kv-language:focus-visible{outline-color:var(--lime)}
 
-.kv-hero video.festival-kv{display:block;width:100%;max-width:800px;height:auto;margin-inline:auto;background:#111}
+.film-dialog{width:min(600px,calc(100% - 2rem));max-height:90vh;margin:5vh auto auto;padding:.75rem;border:0;border-radius:.35rem;background:var(--dark);color:var(--white)}
+.film-dialog::backdrop{background:#111a}
+.film-dialog form{display:flex;justify-content:flex-end;margin-bottom:.65rem}
+.film-dialog button{border:0;cursor:pointer}
+.film-dialog video{display:block;width:100%;max-height:calc(85vh - 4rem);aspect-ratio:16/9;background:#111}
+.area-map{margin:0 0 1.75rem;padding:0;border:0}
+.area-map figcaption{padding:0 0 .55rem}
 
 @media(min-width:741px){.takeshiba-gallery{grid-template-columns:repeat(4,minmax(0,1fr))}}
 
