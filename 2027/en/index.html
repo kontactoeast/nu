@@ -8,10 +8,12 @@
 <title>NU Festival 2027 — Programme Overview</title>
 <meta name="description" content="An overview of NU Festival 2027 and its programmes across three Tokyo districts.">
 <link rel="stylesheet" href="../style.css?v=kv2027">
+<link rel="stylesheet" href="../programme-explorer.css">
+<script type="module" src="../programme-explorer.js"></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header><div class="wrap bar"><a class="brand" href="#main">NU FESTIVAL <span>2027</span></a><nav aria-label="Main navigation"><a href="#festival">Overview</a><a href="#areas">Venues</a><a href="nu-connect.html">NU CONNECT</a><a href="#archive">2026 Highlights</a></nav></div></header>
+<header><div class="wrap bar"><a class="brand" href="#main">NU FESTIVAL <span>2027</span></a><nav aria-label="Main navigation"><a href="#festival">Overview</a><a href="#areas">Venues</a><a href="#programmes">Programme</a><a href="nu-connect.html">NU CONNECT</a><a href="#archive">2026 Highlights</a></nav></div></header>
 <main id="main">
 <section class="hero kv-hero" aria-labelledby="title">
 <div class="wrap">
@@ -33,11 +35,31 @@
 <section class="area-band" id="areas"><div class="wrap section"><p class="label">Areas &amp; venues</p><h2>Festival Areas &amp; Venues</h2>
 <div class="area-grid">
 <!-- 会場コンセプトを追加するときは、対応する会場名を会場セクションにリンクする -->
-<article><h3><a href="takanawa.html">TAKANAWA<br>GATEWAY CITY</a></h3><p class="area-phrase">Experiment and discover.</p><p class="area-programme">Adventurous live sets and media art with Sónar+D, plus DJs and visuals at the station and in the park.</p><a class="area-photo" href="takanawa.html" tabindex="-1" aria-hidden="true"><img src="../assets/takanawa-city.webp" alt="" width="480" height="320" loading="lazy"></a><details class="area-venues"><summary>Venue list</summary><ul><li><a href="takanawa.html#box1000">MoN Takanawa / BOX1000</a></li><li><a href="takanawa.html#box300">MoN Takanawa / BOX300</a> (NU ART × Sónar+D)</li><li><a href="takanawa.html#park-terrace">MoN Takanawa / Park Terrace</a> (NU SESSION)</li><li><a href="takanawa.html#tatami">MoN Takanawa / Tatami</a> (NU ART × Super Deluxe)</li><li>Takanawa Gateway Station South Terrace</li><li>GATEWAY PARK</li><li>NEWoMan TAKANAWA (LUFTBAUM and Takanawa SAUNAS)</li><li>Covered Plaza, 2F <small>To be confirmed</small></li></ul></details></article>
+<article><h3><a href="takanawa.html">TAKANAWA<br>GATEWAY CITY</a></h3><p class="area-phrase">Experiment and discover.</p><p class="area-programme">Adventurous live sets and media art with Sónar+D, plus DJs and visuals at the station and in the park.</p><a class="area-photo" href="takanawa.html" tabindex="-1" aria-hidden="true"><img src="../assets/takanawa-city.webp" alt="" width="480" height="320" loading="lazy"></a><details class="area-venues"><summary>Venue list</summary><ul><li><a href="takanawa.html#box1000">MoN Takanawa / BOX1000</a></li><li><a href="takanawa.html#box300">MoN Takanawa / BOX300</a> (NU ART × Sónar+D)</li><li><a href="takanawa.html#park-terrace">MoN Takanawa / Indoor venue</a> (NU SESSION)</li><li><a href="takanawa.html#tatami">MoN Takanawa / Tatami</a> (NU ART × Super Deluxe)</li><li>Takanawa Gateway Station South Terrace</li><li>GATEWAY PARK</li><li>NEWoMan TAKANAWA (LUFTBAUM and Takanawa SAUNAS)</li><li>Covered Plaza, 2F <small>To be confirmed</small></li></ul></details></article>
 <article><h3><a href="takeshiba.html">WATERS<br>TAKESHIBA</a></h3><p class="area-phrase">Across time, in new forms.</p><p class="area-programme">A waterfront record market, live sets pairing acoustic and electronic music, and listening sessions on the water.</p><a class="area-photo" href="takeshiba.html" tabindex="-1" aria-hidden="true"><img src="../assets/takeshiba-waterfront.webp" alt="" width="435" height="302" loading="lazy"></a><details class="area-venues"><summary>Venue list</summary><ul><li>Lawn Plaza or SHAKOBA</li><li>BANK30</li><li>Cruise boat <small>To be confirmed</small></li></ul></details></article>
-<article><h3><a href="oimachi.html">OIMACHI<br>TRACKS</a></h3><p class="area-phrase">Play and imagine.</p><p class="area-programme">Play with sound in the park, record the sounds of the city, and make instruments from everyday materials.</p><a class="area-photo" href="oimachi.html" tabindex="-1" aria-hidden="true"><img src="../assets/oimachi-city.webp" alt="" width="480" height="320" loading="lazy"></a><details class="area-venues"><summary>Venue list</summary><ul><li>TRACKS PARK</li><li>TRACKS LOUNGE</li><li>The TRAVELERS HOUSE ROOFTOP BAR</li><li>TOHO CINEMAS OIMACHI <small>To be confirmed</small></li></ul></details></article>
+<article><h3><a href="oimachi.html">OIMACHI<br>TRACKS</a></h3><p class="area-phrase">Play and imagine.</p><p class="area-programme">Play with sound in the park, record the sounds of the city, and make instruments from everyday materials.</p><a class="area-photo" href="oimachi.html" tabindex="-1" aria-hidden="true"><img src="../assets/oimachi-city.webp" alt="" width="480" height="320" loading="lazy"></a><details class="area-venues"><summary>Venue list</summary><ul><li>TRACKS PARK</li><li>STATION PLAZA</li><li>The TRAVELERS HOUSE ROOFTOP BAR</li><li>TOHO CINEMAS OIMACHI <small>To be confirmed</small></li></ul></details></article>
 </div></div></section>
-<!-- 会場ごとのコンセプトは、このセクションと同じ構造で独立した section として追加する -->
+<section class="wrap section programme-explorer" id="programmes" aria-labelledby="programmes-heading">
+  <div class="programme-intro">
+    <div>
+      <h2 id="programmes-heading" tabindex="-1">Explore the programme</h2>
+      <p>Browse by area, date or programme type. All times are Japan Standard Time.</p>
+    </div>
+    <div class="programme-actions" hidden>
+      <a class="programme-language" href="../" lang="ja" hreflang="ja">日本語</a>
+      <button type="button" id="copy-programme">Copy this view</button>
+      <input id="programme-url" aria-label="Copy this view" readonly hidden>
+      <span id="programme-copy-message" role="status"></span>
+    </div>
+  </div>
+  <div class="programme-controls" hidden>
+    <div id="programme-modes" role="group" aria-label="Browse by"></div>
+    <div id="programme-filters" role="group" aria-label="Filter"></div>
+  </div>
+  <p id="programme-message" role="status" hidden>Loading programmes.</p>
+  <div id="programme-results"></div>
+  <p id="programme-fallback">Programme details are also available on the <a href="#areas">area pages</a>.</p>
+</section>
 
 <section class="area-band"><div class="wrap section split"><div><p class="label">Neighbourhood and retail partnerships</p><h2>NU CONNECT</h2></div><div><p>The festival brings people to local shops through collaborations in music, art and culture.</p><a class="text-link" href="nu-connect.html">NU CONNECT: Partnership Proposal</a></div></div></section>
 <section id="archive" class="archive"><div class="wrap section"><p class="label">Previous edition</p><h2>2026 Festival Highlights</h2><p>The 2026 edition in Takanawa featured 68 artists across five venues over three days. Explore the photos and full artist lineup.</p><div class="gallery">
