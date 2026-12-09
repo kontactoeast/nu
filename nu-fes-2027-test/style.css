@@ -71,6 +71,9 @@ dt{font-size:.875rem;color:var(--muted);font-weight:700}dd{margin:0}.area-band{b
 .kv-language{font-weight:700}
 .kv-hero .kv-language:focus-visible{outline-color:var(--lime)}
 
-.kv-hero video.festival-kv{display:block;width:100%;height:auto;background:#111}
+.kv-hero video.festival-kv{display:block;width:100%;max-width:800px;height:auto;margin-inline:auto;background:#111}
 
 @media(min-width:741px){.takeshiba-gallery{grid-template-columns:repeat(4,minmax(0,1fr))}}
+
+.tatami-partner-logo{width:88px;height:auto;margin-top:.75rem}
+.station-visual img{width:100%;max-width:720px;height:auto}
