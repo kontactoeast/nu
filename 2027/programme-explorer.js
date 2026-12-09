@@ -2,9 +2,9 @@
 const isJapanese = document.documentElement.lang === 'ja';
 const translate = (ja, en) => isJapanese ? ja : en;
 const areas = {
-  takanawa: translate('高輪', 'Takanawa'),
-  takeshiba: translate('竹芝', 'Takeshiba'),
-  oimachi: translate('大井町', 'Oimachi'),
+  takanawa: translate('高輪ゲートウェイ', 'Takanawa Gateway City'),
+  takeshiba: translate('竹芝ウォーターズ', 'Waters Takeshiba'),
+  oimachi: translate('大井町トラックス', 'Oimachi Tracks'),
 };
 const dates = {
   12: translate('3月12日（金）', 'Fri 12 Mar'),
@@ -123,7 +123,8 @@ function programmeRow(entry, day) {
   link.href = entry.href;
   title.append(link);
   if (state.view !== 'area') details.append(make('p', 'programme-row-area', areas[entry.area]));
-  details.append(title, make('p', 'programme-row-venue', entry.venue));
+  details.append(title);
+  if (entry.venue) details.append(make('p', 'programme-row-venue', entry.venue));
   row.append(details);
   const timing = make('ul', 'programme-row-times');
   if (!entry.slots.length) {
