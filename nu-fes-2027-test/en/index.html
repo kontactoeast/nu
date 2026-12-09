@@ -7,10 +7,10 @@
 <meta name="theme-color" content="#162c20">
 <title>NU Festival 2027 — Programme Overview</title>
 <meta name="description" content="An overview of NU Festival 2027 and its programmes across three Tokyo districts.">
-<link rel="stylesheet" href="../style.css?v=film-dialog">
+<link rel="stylesheet" href="../style.css?v=film-overlay">
 <link rel="stylesheet" href="../programme-explorer.css">
 <script type="module" src="../programme-explorer.js"></script>
-<script type="module" src="../festival-film.js?v=dialog"></script>
+<script defer src="../festival-film.js?v=overlay"></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -23,7 +23,7 @@
   <div class="kv-bar">
     <p class="tagline">A city-wide programme at the intersection of sound, art, and knowledge.</p>
     <div class="kv-actions">
-      <a class="button" id="play-festival-film" href="../assets/nu-festival-2027-film.mp4">▶ Watch the film</a>
+      <button type="button" class="button" id="play-festival-film" aria-haspopup="dialog" data-film-src="../assets/nu-festival-2027-film.mp4">▶ Watch the film</button>
       <a class="kv-language" href="../" lang="ja" hreflang="ja">日本語で見る</a>
       <a class="button" href="#areas">Explore the festival areas</a>
     </div>
@@ -35,7 +35,7 @@
 <div><p>NU Festival turns the city into a testing ground for music, art and science. It brings together artists, musicians, technologists, scientists and researchers to present work that crosses disciplines and makes use of different spaces. The festival also collaborates with Sónar, the international cultural festival.</p><p>In 2027, the festival spans three areas: Takanawa, Takeshiba and Oimachi. The programme includes live music, audiovisual performances, DJ sets, media art, exhibitions and talks.</p><p class="theme">Next × New × Unity</p></div>
 </div><dl class="facts"><div><dt>Dates</dt><dd>Friday 12–Sunday 14 March 2027</dd></div><div><dt>Expected attendance</dt><dd>Approx. 20,000 visits over three days</dd></div><div><dt>Organisers and supporters</dt><dd>NU Festival Executive Committee<br>JR East<br>Support: Embassy of Spain and J-WAVE (pending)</dd></div></dl></section>
 <section class="area-band" id="areas"><div class="wrap section"><p class="label">Areas &amp; venues</p><h2>Festival Areas &amp; Venues</h2>
-<figure class="drawing area-map"><figcaption>Greater Shinagawa Area Map</figcaption><a href="../assets/shinagawa-area-map-labeled.svg"><img src="../assets/shinagawa-area-map-labeled.svg" width="1600" height="444" loading="lazy" alt="Map showing Takeshiba, Takanawa Gateway and Oimachi stations and festival areas"></a></figure>
+<figure class="drawing area-map"><figcaption>Greater Shinagawa Area Map</figcaption><a href="../assets/shinagawa-area-map-venues.svg"><img src="../assets/shinagawa-area-map-venues.svg" width="1300" height="444" loading="lazy" alt="Map showing Takeshiba, Takanawa Gateway and Oimachi stations and festival areas"></a></figure>
 <div class="area-grid">
 <!-- 会場コンセプトを追加するときは、対応する会場名を会場セクションにリンクする -->
 <article><h3><a href="takanawa.html">TAKANAWA<br>GATEWAY CITY</a></h3><p class="area-phrase">Experiment and discover.</p><p class="area-programme">Adventurous live sets and media art with Sónar+D, plus DJs and visuals at the station and in the park.</p><a class="area-photo" href="takanawa.html" tabindex="-1" aria-hidden="true"><img src="../assets/takanawa-city.webp" alt="" width="480" height="320" loading="lazy"></a><details class="area-venues"><summary>Venue list</summary><ul><li><a href="takanawa.html#box1000">MoN Takanawa / BOX1000</a></li><li><a href="takanawa.html#box300">MoN Takanawa / BOX300</a> (NU ART × Sónar+D)</li><li><a href="takanawa.html#park-terrace">MoN Takanawa / Indoor venue</a> (NU SESSION)</li><li><a href="takanawa.html#tatami">MoN Takanawa / Tatami</a> (NU ART × Super Deluxe)</li><li><a href="takanawa.html#nu-station">Takanawa Gateway Station South Terrace</a></li><li>GATEWAY PARK</li><li>NEWoMan TAKANAWA (LUFTBAUM and Takanawa SAUNAS)</li><li>Covered Plaza, 2F <small>Dates to be confirmed</small></li></ul></details></article>
