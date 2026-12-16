@@ -16,7 +16,11 @@ const form=document.querySelector('form'),main=document.querySelector('main'),en
 const root=document.documentElement;
 function language(en){root.lang=en?'en':'ja';document.querySelector('#lang').textContent=en?'日本語':'English'}
 main.onclick=e=>{if(e.target.id==='lang')language(root.lang==='ja')};
-language(!navigator.language.startsWith('ja'));
+const englishEntry = new URLSearchParams(location.search).get('lang') === 'en';
+language(englishEntry || !navigator.language.startsWith('ja'));
+if (englishEntry) {
+  document.querySelectorAll('header a').forEach(link => link.href = 'en/' + link.getAttribute('href'));
+}
 const field=document.querySelector('#pass');
 document.querySelector('#reveal').onchange=e=>field.type=e.target.checked?'text':'password';
 form.onsubmit=async e=>{
